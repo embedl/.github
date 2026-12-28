@@ -28,7 +28,7 @@ Let teams compile and verify models for embedded devices together, with full tra
 
 ---
 
-### **Embedl Models** ([Community](https://huggingface.co/embedl))
+### **[Embedl Models](https://embedl.com)**
 
 Pre-optimized models that can be used **off-the-shelf** or customized for specific hardware target
 supported by the [flash-head](https://github.com/embedl/flash-head) package.
